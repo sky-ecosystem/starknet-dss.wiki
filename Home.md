@@ -1,0 +1,18 @@
+# Phase 2
+What needs to be ported to Cairo?
+## L2 Vat
+[xdomain-dss](https://github.com/makerdao/xdomain-dss)
+- Dai.sol
+- DaiJoin.sol
+- GemJoin.sol
+- Vat.sol
+## L2 Teleport
+[dss-teleport](https://github.com/makerdao/dss-teleport)
+- TeleportConstantFee.sol
+- TeleportFees.sol
+- TeleportGUID.sol
+- TeleportJoin.sol
+- TeleportOracleAuth.sol
+
+## DssBridge
+[dss-bridge](https://github.com/makerdao/xdomain/tree/add-dss-support/packages/dss-bridge)
