@@ -1,4 +1,3 @@
-# Phase 2
 What needs to be ported to Cairo?
 ## L2 Vat
 [xdomain-dss](https://github.com/makerdao/xdomain-dss/tree/add-end/src)
