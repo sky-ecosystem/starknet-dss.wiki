@@ -14,6 +14,7 @@
 - TeleportGUID.sol
 - TeleportJoin.sol
 - TeleportOracleAuth.sol
+- TeleportRouter.sol
 
 ## DssBridge
 [dss-bridge](https://github.com/makerdao/xdomain/tree/add-dss-support/packages/dss-bridge)
