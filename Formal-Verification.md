@@ -87,21 +87,80 @@
 ## L2 Teleport
 * repo: [dss-teleport](https://github.com/makerdao/dss-teleport)
 
-### TeleportConstantFee.sol
-* [solidity](https://github.com/makerdao/dss-teleport/blob/routing-v2/src/TeleportConstantFee.sol)
-* [certora](https://github.com/makerdao/dss-teleport/blob/routing-v2/certora/TeleportConstantFee.spec)
-
 ### TeleportJoin.sol
 * [solidity](https://github.com/makerdao/dss-teleport/blob/routing-v2/src/TeleportJoin.sol)
 * [certora](https://github.com/makerdao/dss-teleport/blob/routing-v2/certora/TeleportJoin.spec)
+* cairo in progress
+
+| rule                       | status  |
+|----------------------------|---------|
+| cureCantChangeIfVatCaged   | backlog |
+| fallback_revert            | backlog |
+| rely                       | backlog |
+| rely_revert                | backlog |
+| deny                       | backlog |
+| deny_revert                | backlog |
+| file_address               | backlog |
+| file_address_revert        | backlog |
+| file_domain_address        | backlog |
+| file_domain_address_revert | backlog |
+| file_domain_uint256        | backlog |
+| file_domain_uint256_revert | backlog |
+| requestMint                | backlog |
+| requestMint_revert         | backlog |
+| mintPending                | backlog |
+| mintPending_revert         | backlog |
+| settle                     | backlog |
+| settle_revert              | backlog |
 
 ### TeleportOracleAuth.sol
 * [solidity](https://github.com/makerdao/dss-teleport/blob/routing-v2/src/TeleportOracleAuth.sol)
 * [certora](https://github.com/makerdao/dss-teleport/blob/routing-v2/certora/TeleportOracleAuth.spec)
+* cairo in progress
+
+| rule                 | status  |
+|----------------------|---------|
+| fallback_revert      | backlog |
+| rely                 | backlog |
+| rely_revert          | backlog |
+| deny                 | backlog |
+| deny_revert          | backlog |
+| file_uint256         | backlog |
+| file_uint256_revert  | backlog |
+| addSigners           | backlog |
+| addSigners_revert    | backlog |
+| removeSigners        | backlog |
+| removeSigners_revert | backlog |
+| requestMint          | backlog |
+| requestMint_revert   | backlog |
+
+### TeleportConstantFee.sol
+* [solidity](https://github.com/makerdao/dss-teleport/blob/routing-v2/src/TeleportConstantFee.sol)
+* [certora](https://github.com/makerdao/dss-teleport/blob/routing-v2/certora/TeleportConstantFee.spec)
+
+| rule            | status  |
+|-----------------|---------|
+| fallback_revert | backlog |
+| getFee          | backlog |
+| getFee_revert   | backlog |
 
 ### TeleportRouter.sol
 * [solidity](https://github.com/makerdao/dss-teleport/blob/routing-v2/src/TeleportRouter.sol)
 * [certora](https://github.com/makerdao/dss-teleport/blob/routing-v2/certora/TeleportRouter.spec)
+
+| rule                       | status  |
+|----------------------------|---------|
+| fallback_revert            | backlog |
+| rely                       | backlog |
+| rely_revert                | backlog |
+| deny                       | backlog |
+| deny_revert                | backlog |
+| file_domain_address        | backlog |
+| file_domain_address_revert | backlog |
+| requestMint                | backlog |
+| requestMint_revert         | backlog |
+| settle                     | backlog |
+| settle_revert              | backlog |
 
 ## DssBridge
 Design not finalized yet.
