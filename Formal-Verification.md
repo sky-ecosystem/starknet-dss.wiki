@@ -87,7 +87,7 @@
 ## L2 Teleport
 * repo: [dss-teleport](https://github.com/makerdao/dss-teleport)
 
-### TeleportJoin.sol
+### TeleportJoin
 * [solidity](https://github.com/makerdao/dss-teleport/blob/routing-v2/src/TeleportJoin.sol)
 * [certora](https://github.com/makerdao/dss-teleport/blob/routing-v2/certora/TeleportJoin.spec)
 * cairo in progress
@@ -113,7 +113,7 @@
 | settle                     | backlog |
 | settle_revert              | backlog |
 
-### TeleportOracleAuth.sol
+### TeleportOracleAuth
 * [solidity](https://github.com/makerdao/dss-teleport/blob/routing-v2/src/TeleportOracleAuth.sol)
 * [certora](https://github.com/makerdao/dss-teleport/blob/routing-v2/certora/TeleportOracleAuth.spec)
 * cairo in progress
@@ -134,7 +134,7 @@
 | requestMint          | backlog |
 | requestMint_revert   | backlog |
 
-### TeleportConstantFee.sol
+### TeleportConstantFee
 * [solidity](https://github.com/makerdao/dss-teleport/blob/routing-v2/src/TeleportConstantFee.sol)
 * [certora](https://github.com/makerdao/dss-teleport/blob/routing-v2/certora/TeleportConstantFee.spec)
 
@@ -144,7 +144,7 @@
 | getFee          | backlog |
 | getFee_revert   | backlog |
 
-### TeleportRouter.sol
+### TeleportRouter
 * [solidity](https://github.com/makerdao/dss-teleport/blob/routing-v2/src/TeleportRouter.sol)
 * [certora](https://github.com/makerdao/dss-teleport/blob/routing-v2/certora/TeleportRouter.spec)
 
