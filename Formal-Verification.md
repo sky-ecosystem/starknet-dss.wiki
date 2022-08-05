@@ -1,4 +1,4 @@
-## L2 dss
+## L2 Dss
 * [repo](https://github.com/makerdao/xdomain-dss/tree/add-end/src)
 
 ### Vat
