@@ -7,7 +7,7 @@
 - Cure.sol
 - End.sol
 ## L2 Teleport
-[repo](https://github.com/makerdao/dss-teleport)
+[repo](https://github.com/makerdao/dss-teleport/tree/routing-v2)
 - TeleportConstantFee.sol
 - TeleportFees.sol
 - TeleportGUID.sol
